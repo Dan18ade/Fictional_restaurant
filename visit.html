@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit — Tin &amp; Tide</title>
+<meta name="description" content="Hours, address and how to ask for the long table at Tin &amp; Tide, Ashfield Quay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Karla:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="wordmark" href="index.html">Tin <span>&amp;</span> Tide</a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Counter</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="visit.html" aria-current="page">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="menu-head">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow">Ashfield Quay</p>
+        <h1>Come and sit down</h1>
+        <p class="lede">Twelve stools along the counter and one long table at the back. The stools are first come, first served — always.</p>
+      </div>
+    </section>
+
+    <section class="course">
+      <div class="wrap visit-grid">
+
+        <div class="reveal">
+          <h2 style="font-size:1.75rem">Hours</h2>
+          <table class="hours">
+            <caption class="eyebrow" style="text-align:left;padding-bottom:0.75rem">Last orders 45 minutes before close</caption>
+            <tbody>
+              <tr><th scope="row">Monday</th><td class="is-shut">Closed</td></tr>
+              <tr><th scope="row">Tuesday</th><td>4pm – 11pm</td></tr>
+              <tr><th scope="row">Wednesday</th><td>4pm – 11pm</td></tr>
+              <tr><th scope="row">Thursday</th><td>4pm – 12am</td></tr>
+              <tr><th scope="row">Friday</th><td>4pm – 12am</td></tr>
+              <tr><th scope="row">Saturday</th><td>1pm – 12am</td></tr>
+              <tr><th scope="row">Sunday</th><td>1pm – 8pm</td></tr>
+            </tbody>
+          </table>
+
+          <h2 style="font-size:1.75rem;margin-top:3rem">Where</h2>
+          <address class="address">
+            14 Cooperage Lane<br>
+            Ashfield Quay<br>
+            <br>
+            <a href="mailto:hello@tinandtide.example">hello@tinandtide.example</a><br>
+            <span class="form__demo">Fictional address · fictional email</span>
+          </address>
+
+          <p style="margin-top:2rem;color:var(--muted)">
+            The lane runs behind the old cooperage. Look for the green door with the tin nailed to it — there is no sign.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <h2 style="font-size:1.75rem">The long table</h2>
+          <p style="margin-top:1rem;color:var(--muted);max-width:46ch">
+            Six to eight people, one sitting a night. Tell us when you'd like to come and we'll reply within a day to confirm or offer another evening.
+          </p>
+
+          <form class="form" id="tableForm" novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <p class="field__error" data-error-for="name" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="field__error" data-error-for="email" aria-live="polite"></p>
+            </div>
+
+            <div class="form__pair">
+              <div class="field">
+                <label for="date">Preferred date</label>
+                <input type="date" id="date" name="date" required>
+                <p class="field__error" data-error-for="date" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="party">How many</label>
+                <select id="party" name="party" required>
+                  <option value="">Choose</option>
+                  <option value="6">6 people</option>
+                  <option value="7">7 people</option>
+                  <option value="8">8 people</option>
+                </select>
+                <p class="field__error" data-error-for="party" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="notes">Anything we should know</label>
+              <textarea id="notes" name="notes" placeholder="Allergies, a birthday, a tin you're hoping we still have."></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn--solid">Send enquiry</button>
+            </div>
+
+            <p class="form__result" id="formResult" role="status" tabindex="-1" hidden></p>
+            <p class="form__demo">Demo form — nothing is sent or stored.</p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div>
+          <h2>Tin &amp; Tide</h2>
+          <p>A conservas counter. Tins, bread, sherry, twelve stools.</p>
+        </div>
+        <div>
+          <p class="eyebrow">Find us</p>
+          <ul>
+            <li>14 Cooperage Lane</li>
+            <li>Ashfield Quay</li>
+            <li>Open Tue–Sun</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Pages</p>
+          <ul>
+            <li><a href="index.html">The counter</a></li>
+            <li><a href="menu.html">Menu</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot__legal">
+        <span>Tin &amp; Tide is a fictional restaurant, built as a portfolio piece.</span>
+        <span>No real business, address or booking is represented here.</span>
+      </p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
